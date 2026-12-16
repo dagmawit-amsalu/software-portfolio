@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Dagmawit Amsalu, Software Engineering student seeking a software engineering internship.">
+  <title>Dagmawit Amsalu — Software Engineering Student</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%231a2744'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%237fb3f5'>D</text></svg>">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand">DA<span>.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <p class="hero-kicker">Software Engineering Student</p>
+      <h1 class="hero-name">Dagmawit Amsalu</h1>
+      <p class="hero-tagline">Software Engineering student interested in full-stack development — particularly backend development, database design, and building complete web applications.</p>
+      <p class="hero-status">Fourth-year Software Engineering student seeking a software engineering internship.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div>
+            <p>I'm a fourth-year Software Engineering student in a five-year program with a strong interest in full-stack development. I'm particularly drawn to backend development, database design, and building complete web applications that solve real problems.</p>
+            <p>At Syntax Software Solution, I contributed to the development of hotel and restaurant management systems, gaining experience working on full-stack web applications used in real business environments.</p>
+          </div>
+          <ul class="about-highlights">
+            <li><strong>Interest:</strong> Full-stack development</li>
+            <li><strong>Focus:</strong> Backend development, database design &amp; web applications</li>
+            <li><strong>Status:</strong> Seeking a software engineering internship</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Programming Languages</h3>
+            <ul><li>Python</li><li>JavaScript</li><li>PHP</li></ul>
+          </div>
+          <div class="skill-card">
+            <h3>Backend Development</h3>
+            <ul><li>FastAPI fundamentals</li><li>REST API fundamentals</li><li>Backend logic</li></ul>
+          </div>
+          <div class="skill-card">
+            <h3>Frontend Development</h3>
+            <ul><li>HTML5</li><li>CSS3</li><li>React</li><li>TypeScript</li></ul>
+          </div>
+          <div class="skill-card">
+            <h3>Database Management</h3>
+            <ul><li>MySQL</li><li>PostgreSQL</li><li>SQL</li></ul>
+          </div>
+          <div class="skill-card">
+            <h3>Development Tools</h3>
+            <ul><li>Git</li><li>GitHub</li><li>Postman</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/azwa-dashboard.png" alt="AZWA Guest House Management System dashboard" class="project-image">
+            </div>
+            <div class="project-gallery">
+              <img src="assets/images/azwa-rooms.png" alt="AZWA Guest House Management System room management page" class="project-image" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>AZWA Guest House Management System</h3>
+              <p class="project-stack">PHP 8.3 · MySQL/MariaDB · PDO · JavaScript · Chart.js</p>
+              <p>A guest house management system with room management, guest management, reservations, check-in/check-out workflows, reporting, and a public guest website.</p>
+              <ul class="project-features">
+                <li>Room &amp; guest management</li>
+                <li>Reservations and check-in/check-out</li>
+                <li>Reporting dashboard</li>
+                <li>Public guest-facing website</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/dagmawit-amsalu/azwa-guest-house-management" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/images/expense-dashboard.png" alt="Personal Expense Tracker dashboard" class="project-image">
+            </div>
+            <div class="project-gallery">
+              <img src="assets/images/expense-budgets.png" alt="Personal Expense Tracker budgets page" class="project-image" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Personal Expense Tracker</h3>
+              <p class="project-stack">Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic</p>
+              <p>A web application for tracking personal finances, built with a FastAPI backend and PostgreSQL database.</p>
+              <ul class="project-features">
+                <li>Transaction management</li>
+                <li>Expense categories</li>
+                <li>Monthly budgets</li>
+                <li>Financial summaries</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/dagmawit-amsalu/personal-expense-tracker" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Syntax Software Solution</h3>
+              <p class="timeline-meta">Software Development — 2025 to August 2026</p>
+              <p>Worked on hotel and restaurant management systems, contributing to full-stack web applications used in real business environments.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Bachelor of Science in Software Engineering</h3>
+              <p class="timeline-meta">Bahir Dar Institute of Technology — Expected graduation: June 2027</p>
+              <p>Fourth-year student in a five-year program.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>I'm open to software engineering internship opportunities. Feel free to reach out.</p>
+        <div class="contact-links">
+          <a href="mailto:amsaludagmawit@gmail.com" class="contact-link">Email</a>
+          <a href="https://github.com/dagmawit-amsalu" class="contact-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Dagmawit Amsalu. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
